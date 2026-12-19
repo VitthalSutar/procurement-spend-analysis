@@ -5,7 +5,7 @@
 ![Domain](https://img.shields.io/badge/Domain-Procurement_%26_SCM-0A66C2?style=for-the-badge)
 
 ## 📌 Project Overview
-An end-to-end **Procurement Spend Analytics & Supplier Performance** project simulating a corporate purchasing dataset of **500+ Purchase Orders (POs)**. Built to identify cost-saving opportunities, track **Maverick Spend**, flag **Price Variance (Leakage)**, and evaluate suppliers using a weighted **Vendor Scorecard**.
+An end-to-end **Procurement Spend Analytics & Supplier Performance** project simulating a corporate purchasing dataset of **500+ Purchase Orders (POs)**. Built to identify cost-saving opportunities, track **Maverick Spend**, flag **Price Variance (Leakage)**, and evaluate suppliers using a weighted **Vendor Scorecard** and **80/20 Pareto Analysis**.
 
 ---
 
