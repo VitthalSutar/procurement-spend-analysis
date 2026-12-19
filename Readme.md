@@ -10,10 +10,10 @@ An end-to-end **Procurement Spend Analytics & Supplier Performance** project sim
 ---
 
 ## 🖼️ Executive Dashboard Preview
-> *Interactive Excel Dashboard built with Pivot Tables, Slicers, Conditional Formatting, and Pareto Combo Charts.*
+> *Interactive Excel Dashboard built with Pivot Tables, Conditional Formatting*
 
 ![Procurement Dashboard](/images/dashboard_preview.png)
-
+![Vendor Scorecard](/images/vendor%20scorecard.png)
 ---
 
 ## 🎯 Key Procurement KPIs Analyzed
