@@ -1,0 +1,501 @@
+PO_Number,PO_Date,Vendor_Name,Category,Contract_Status,Quantity,Unit_Contract_Price,Unit_Invoiced_Price,Total_Contract_Value,Total_Invoiced_Value,Price_Variance,Promised_Delivery_Date,Actual_Delivery_Date,Delivery_Delay_Days,On_Time_Delivery,Defect_Flag
+PO-2025-0001,13-01-2025,Reliance Freight Co,Logistics & Freight,On-Contract,11,454.51,454.51,4999.61,4999.61,0,26-01-2025,24-01-2025,0,Yes,Yes
+PO-2025-0002,16-09-2025,Precision Parts Inc,Raw Materials,Maverick,127,192.75,192.75,24479.25,24479.25,0,21-09-2025,21-09-2025,0,Yes,No
+PO-2025-0003,24-06-2025,Reliance Freight Co,Logistics & Freight,On-Contract,11,191.74,211.82,2109.14,2330.02,220.88,07-07-2025,06-07-2025,0,Yes,No
+PO-2025-0004,02-10-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,25,110.57,110.57,2764.25,2764.25,0,10-10-2025,17-10-2025,7,No,No
+PO-2025-0005,24-01-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,44,159.3,159.3,7009.2,7009.2,0,05-02-2025,03-02-2025,0,Yes,No
+PO-2025-0006,10-12-2025,TechCore Systems,IT Hardware & Software,On-Contract,22,407.1,407.1,8956.2,8956.2,0,23-12-2025,23-12-2025,0,Yes,No
+PO-2025-0007,24-11-2025,Precision Parts Inc,Raw Materials,Maverick,78,391.19,391.19,30512.82,30512.82,0,06-12-2025,04-12-2025,0,Yes,No
+PO-2025-0008,11-06-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,34,214.29,214.29,7285.86,7285.86,0,22-06-2025,21-06-2025,0,Yes,No
+PO-2025-0009,26-10-2025,TechCore Systems,IT Hardware & Software,On-Contract,18,1040.27,1040.27,18724.86,18724.86,0,12-11-2025,10-11-2025,0,Yes,No
+PO-2025-0010,02-11-2025,Reliance Freight Co,Logistics & Freight,Maverick,34,388.1,388.1,13195.4,13195.4,0,09-11-2025,09-11-2025,0,Yes,No
+PO-2025-0011,02-10-2025,Reliance Freight Co,Logistics & Freight,On-Contract,12,282.08,287.81,3384.96,3453.72,68.76,15-10-2025,21-10-2025,6,No,No
+PO-2025-0012,02-04-2025,Vertex Consulting,Professional Services,On-Contract,5,1762.5,1762.5,8812.5,8812.5,0,23-04-2025,23-04-2025,0,Yes,No
+PO-2025-0013,29-09-2025,Horizon Packaging,MRO Supplies,On-Contract,17,42.34,42.34,719.78,719.78,0,04-10-2025,03-10-2025,0,Yes,No
+PO-2025-0014,18-10-2025,Precision Parts Inc,Raw Materials,On-Contract,37,442.73,442.73,16381.01,16381.01,0,25-10-2025,24-10-2025,0,Yes,No
+PO-2025-0015,28-09-2025,GlobalRaw Corp,Raw Materials,On-Contract,71,355.27,355.27,25224.17,25224.17,0,16-10-2025,25-10-2025,9,No,No
+PO-2025-0016,07-05-2025,Vanguard IT Services,IT Hardware & Software,Maverick,20,1130.88,1109.66,22617.6,22193.2,-424.4,19-05-2025,17-05-2025,0,Yes,No
+PO-2025-0017,19-06-2025,GlobalRaw Corp,Raw Materials,On-Contract,144,190.7,190.7,27460.8,27460.8,0,26-06-2025,25-06-2025,0,Yes,No
+PO-2025-0018,28-07-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,70,79.92,79.92,5594.4,5594.4,0,08-08-2025,08-08-2025,0,Yes,No
+PO-2025-0019,01-02-2025,Reliance Freight Co,Logistics & Freight,On-Contract,11,261.9,278.89,2880.9,3067.79,186.89,18-02-2025,03-03-2025,13,No,No
+PO-2025-0020,08-02-2025,Precision Parts Inc,Raw Materials,On-Contract,45,136.69,136.69,6151.05,6151.05,0,27-02-2025,13-03-2025,14,No,No
+PO-2025-0021,27-03-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,66,164.88,160.22,10882.08,10574.52,-307.56,14-04-2025,12-04-2025,0,Yes,No
+PO-2025-0022,23-12-2025,Precision Parts Inc,Raw Materials,On-Contract,75,439.67,439.67,32975.25,32975.25,0,12-01-2026,11-01-2026,0,Yes,Yes
+PO-2025-0023,15-09-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,10,533.1,547.38,5331,5473.8,142.8,06-10-2025,06-10-2025,0,Yes,No
+PO-2025-0024,19-10-2025,Horizon Packaging,MRO Supplies,On-Contract,94,37.71,37.71,3544.74,3544.74,0,31-10-2025,29-10-2025,0,Yes,No
+PO-2025-0025,10-06-2025,Reliance Freight Co,Logistics & Freight,Maverick,24,355.75,355.75,8538,8538,0,22-06-2025,20-06-2025,0,Yes,No
+PO-2025-0026,21-02-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,21,209.61,202.76,4401.81,4257.96,-143.85,28-02-2025,28-02-2025,0,Yes,No
+PO-2025-0027,04-06-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,24,569.29,569.29,13662.96,13662.96,0,25-06-2025,25-06-2025,0,Yes,No
+PO-2025-0028,21-03-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,106,78.15,78.15,8283.9,8283.9,0,03-04-2025,01-04-2025,0,Yes,No
+PO-2025-0029,27-01-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,7,80.96,80.96,566.72,566.72,0,03-02-2025,02-02-2025,0,Yes,No
+PO-2025-0030,07-08-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,14,395.52,395.52,5537.28,5537.28,0,12-08-2025,12-08-2025,0,Yes,No
+PO-2025-0031,21-01-2025,TechCore Systems,IT Hardware & Software,On-Contract,23,454.19,454.19,10446.37,10446.37,0,06-02-2025,04-02-2025,0,Yes,No
+PO-2025-0032,02-05-2025,GlobalRaw Corp,Raw Materials,On-Contract,65,410.87,449.35,26706.55,29207.75,2501.2,12-05-2025,25-05-2025,13,No,No
+PO-2025-0033,08-05-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,28,84.29,89.94,2360.12,2518.32,158.2,21-05-2025,21-05-2025,0,Yes,No
+PO-2025-0034,27-04-2025,TechCore Systems,IT Hardware & Software,On-Contract,14,792.39,792.39,11093.46,11093.46,0,09-05-2025,07-05-2025,0,Yes,No
+PO-2025-0035,02-10-2025,TechCore Systems,IT Hardware & Software,On-Contract,10,567.85,567.85,5678.5,5678.5,0,17-10-2025,19-10-2025,2,No,No
+PO-2025-0036,10-06-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,29,84.71,84.71,2456.59,2456.59,0,28-06-2025,28-06-2025,0,Yes,Yes
+PO-2025-0037,03-10-2025,Horizon Packaging,MRO Supplies,On-Contract,100,167.72,167.72,16772,16772,0,14-10-2025,12-10-2025,0,Yes,No
+PO-2025-0038,08-12-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,11,1131.62,1131.62,12447.82,12447.82,0,26-12-2025,26-12-2025,0,Yes,No
+PO-2025-0039,19-10-2025,GlobalRaw Corp,Raw Materials,On-Contract,97,214.68,214.68,20823.96,20823.96,0,02-11-2025,31-10-2025,0,Yes,No
+PO-2025-0040,20-04-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,7,1288.28,1288.28,9017.96,9017.96,0,11-05-2025,11-05-2025,0,Yes,No
+PO-2025-0041,01-05-2025,Horizon Packaging,MRO Supplies,On-Contract,33,28.79,28.79,950.07,950.07,0,15-05-2025,13-05-2025,0,Yes,No
+PO-2025-0042,19-11-2025,TechCore Systems,IT Hardware & Software,On-Contract,17,899.48,899.48,15291.16,15291.16,0,30-11-2025,29-11-2025,0,Yes,No
+PO-2025-0043,06-08-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,38,205.43,205.43,7806.34,7806.34,0,18-08-2025,18-08-2025,0,Yes,No
+PO-2025-0044,29-09-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,21,1522.51,1522.51,31972.71,31972.71,0,14-10-2025,22-10-2025,8,No,No
+PO-2025-0045,01-09-2025,GlobalRaw Corp,Raw Materials,On-Contract,90,372.72,372.72,33544.8,33544.8,0,20-09-2025,18-09-2025,0,Yes,No
+PO-2025-0046,20-05-2025,Precision Parts Inc,Raw Materials,On-Contract,40,165.66,165.66,6626.4,6626.4,0,04-06-2025,04-06-2025,0,Yes,Yes
+PO-2025-0047,05-10-2025,TechCore Systems,IT Hardware & Software,Maverick,15,884.22,884.22,13263.3,13263.3,0,24-10-2025,22-10-2025,0,Yes,No
+PO-2025-0048,02-09-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,29,534.05,534.05,15487.45,15487.45,0,07-09-2025,12-09-2025,5,No,No
+PO-2025-0049,23-04-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,36,163.06,163.06,5870.16,5870.16,0,13-05-2025,12-05-2025,0,Yes,No
+PO-2025-0050,07-03-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,20,1294.5,1375.87,25890,27517.4,1627.4,12-03-2025,22-03-2025,10,No,No
+PO-2025-0051,17-06-2025,Precision Parts Inc,Raw Materials,On-Contract,117,211.82,211.82,24782.94,24782.94,0,28-06-2025,27-06-2025,0,Yes,No
+PO-2025-0052,27-01-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,114,173.38,167.73,19765.32,19121.22,-644.1,12-02-2025,10-02-2025,0,Yes,No
+PO-2025-0053,31-08-2025,Precision Parts Inc,Raw Materials,On-Contract,139,350.82,350.82,48763.98,48763.98,0,08-09-2025,06-09-2025,0,Yes,No
+PO-2025-0054,25-03-2025,GlobalRaw Corp,Raw Materials,On-Contract,99,310.01,310.01,30690.99,30690.99,0,08-04-2025,06-04-2025,0,Yes,No
+PO-2025-0055,18-11-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,12,508.3,496.09,6099.6,5953.08,-146.52,30-11-2025,29-11-2025,0,Yes,No
+PO-2025-0056,07-01-2025,Reliance Freight Co,Logistics & Freight,On-Contract,32,582.35,582.35,18635.2,18635.2,0,25-01-2025,27-01-2025,2,No,No
+PO-2025-0057,30-11-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,114,99.94,99.94,11393.16,11393.16,0,13-12-2025,13-12-2025,0,Yes,No
+PO-2025-0058,14-02-2025,PrimeMRO Solutions,MRO Supplies,Maverick,111,97.03,97.03,10770.33,10770.33,0,27-02-2025,03-03-2025,4,No,No
+PO-2025-0059,19-04-2025,Precision Parts Inc,Raw Materials,Maverick,91,410.51,410.51,37356.41,37356.41,0,05-05-2025,11-05-2025,6,No,No
+PO-2025-0060,28-07-2025,GlobalRaw Corp,Raw Materials,On-Contract,141,333.15,333.15,46974.15,46974.15,0,17-08-2025,15-08-2025,0,Yes,No
+PO-2025-0061,06-06-2025,Reliance Freight Co,Logistics & Freight,On-Contract,27,341.48,341.48,9219.96,9219.96,0,22-06-2025,22-06-2025,0,Yes,No
+PO-2025-0062,03-03-2025,Precision Parts Inc,Raw Materials,On-Contract,67,183.21,183.21,12275.07,12275.07,0,14-03-2025,14-03-2025,0,Yes,No
+PO-2025-0063,21-02-2025,SwiftMove Logistics,Logistics & Freight,Maverick,16,286.02,286.02,4576.32,4576.32,0,04-03-2025,03-03-2025,0,Yes,No
+PO-2025-0064,06-03-2025,TechCore Systems,IT Hardware & Software,On-Contract,20,726.51,726.51,14530.2,14530.2,0,26-03-2025,24-03-2025,0,Yes,No
+PO-2025-0065,28-02-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,41,249.95,258.68,10247.95,10605.88,357.93,07-03-2025,05-03-2025,0,Yes,No
+PO-2025-0066,02-03-2025,Nova Office Solutions,Facilities & Maintenance,On-Contract,19,289.44,289.44,5499.36,5499.36,0,20-03-2025,20-03-2025,0,Yes,No
+PO-2025-0067,19-10-2025,TechCore Systems,IT Hardware & Software,On-Contract,5,1721.39,1721.39,8606.95,8606.95,0,25-10-2025,25-10-2025,0,Yes,No
+PO-2025-0068,08-02-2025,GlobalRaw Corp,Raw Materials,On-Contract,140,216.12,216.12,30256.8,30256.8,0,18-02-2025,17-02-2025,0,Yes,No
+PO-2025-0069,16-05-2025,Reliance Freight Co,Logistics & Freight,Maverick,19,441.44,441.44,8387.36,8387.36,0,27-05-2025,27-05-2025,0,Yes,No
+PO-2025-0070,19-10-2025,TechCore Systems,IT Hardware & Software,On-Contract,24,756.14,756.14,18147.36,18147.36,0,02-11-2025,01-11-2025,0,Yes,No
+PO-2025-0071,10-08-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,10,253.02,253.02,2530.2,2530.2,0,25-08-2025,23-08-2025,0,Yes,Yes
+PO-2025-0072,18-05-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,75,105.44,105.44,7908,7908,0,24-05-2025,22-05-2025,0,Yes,No
+PO-2025-0073,16-02-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,56,128.87,128.87,7216.72,7216.72,0,08-03-2025,07-03-2025,0,Yes,No
+PO-2025-0074,09-10-2025,Horizon Packaging,MRO Supplies,On-Contract,47,75.11,75.11,3530.17,3530.17,0,15-10-2025,14-10-2025,0,Yes,No
+PO-2025-0075,05-10-2025,Reliance Freight Co,Logistics & Freight,On-Contract,38,312.8,312.8,11886.4,11886.4,0,24-10-2025,22-10-2025,0,Yes,No
+PO-2025-0076,28-05-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,12,162.99,162.99,1955.88,1955.88,0,16-06-2025,15-06-2025,0,Yes,No
+PO-2025-0077,28-07-2025,GlobalRaw Corp,Raw Materials,On-Contract,138,432.53,432.53,59689.14,59689.14,0,04-08-2025,02-08-2025,0,Yes,No
+PO-2025-0078,01-08-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,73,110.45,110.45,8062.85,8062.85,0,21-08-2025,25-08-2025,4,No,No
+PO-2025-0079,22-05-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,22,301.55,301.55,6634.1,6634.1,0,09-06-2025,09-06-2025,0,Yes,No
+PO-2025-0080,18-03-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,12,1127.88,1127.88,13534.56,13534.56,0,06-04-2025,05-04-2025,0,Yes,No
+PO-2025-0081,20-10-2025,Reliance Freight Co,Logistics & Freight,On-Contract,7,293.18,293.18,2052.26,2052.26,0,06-11-2025,05-11-2025,0,Yes,No
+PO-2025-0082,30-11-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,31,102.86,102.86,3188.66,3188.66,0,09-12-2025,07-12-2025,0,Yes,No
+PO-2025-0083,22-08-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,14,183.67,183.67,2571.38,2571.38,0,27-08-2025,26-08-2025,0,Yes,No
+PO-2025-0084,18-06-2025,GlobalRaw Corp,Raw Materials,On-Contract,144,407.89,418.84,58736.16,60312.96,1576.8,05-07-2025,16-07-2025,11,No,No
+PO-2025-0085,16-02-2025,Nova Office Solutions,Facilities & Maintenance,On-Contract,45,270.05,279.94,12152.25,12597.3,445.05,06-03-2025,19-03-2025,13,No,Yes
+PO-2025-0086,29-01-2025,TechCore Systems,IT Hardware & Software,On-Contract,6,666.3,666.3,3997.8,3997.8,0,12-02-2025,11-02-2025,0,Yes,No
+PO-2025-0087,15-07-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,14,254.48,254.48,3562.72,3562.72,0,27-07-2025,27-07-2025,0,Yes,No
+PO-2025-0088,28-05-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,20,748.73,748.73,14974.6,14974.6,0,07-06-2025,06-06-2025,0,Yes,No
+PO-2025-0089,05-09-2025,Nova Office Solutions,Facilities & Maintenance,On-Contract,27,235.2,235.2,6350.4,6350.4,0,13-09-2025,13-09-2025,0,Yes,No
+PO-2025-0090,17-10-2025,Precision Parts Inc,Raw Materials,On-Contract,147,394.84,394.84,58041.48,58041.48,0,23-10-2025,04-11-2025,12,No,No
+PO-2025-0091,08-04-2025,Precision Parts Inc,Raw Materials,On-Contract,55,327.32,327.32,18002.6,18002.6,0,21-04-2025,21-04-2025,0,Yes,No
+PO-2025-0092,09-03-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,31,229.04,229.04,7100.24,7100.24,0,16-03-2025,22-03-2025,6,No,No
+PO-2025-0093,26-03-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,23,281.57,281.57,6476.11,6476.11,0,08-04-2025,16-04-2025,8,No,No
+PO-2025-0094,13-12-2025,Vertex Consulting,Professional Services,On-Contract,9,1048.66,1023.59,9437.94,9212.31,-225.63,30-12-2025,12-01-2026,13,No,No
+PO-2025-0095,27-10-2025,Reliance Freight Co,Logistics & Freight,On-Contract,11,453.68,453.68,4990.48,4990.48,0,13-11-2025,19-11-2025,6,No,No
+PO-2025-0096,28-11-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,24,442.16,424.97,10611.84,10199.28,-412.56,05-12-2025,04-12-2025,0,Yes,No
+PO-2025-0097,03-10-2025,Precision Parts Inc,Raw Materials,On-Contract,127,313.82,313.82,39855.14,39855.14,0,12-10-2025,11-10-2025,0,Yes,No
+PO-2025-0098,24-05-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,33,350.11,350.11,11553.63,11553.63,0,30-05-2025,28-05-2025,0,Yes,No
+PO-2025-0099,27-11-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,17,341.42,341.42,5804.14,5804.14,0,13-12-2025,12-12-2025,0,Yes,No
+PO-2025-0100,11-01-2025,Reliance Freight Co,Logistics & Freight,On-Contract,13,504.14,556.06,6553.82,7228.78,674.96,17-01-2025,21-01-2025,4,No,No
+PO-2025-0101,30-04-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,15,67.98,67.98,1019.7,1019.7,0,15-05-2025,15-05-2025,0,Yes,No
+PO-2025-0102,14-01-2025,GlobalRaw Corp,Raw Materials,On-Contract,102,125.21,125.21,12771.42,12771.42,0,23-01-2025,21-01-2025,0,Yes,No
+PO-2025-0103,18-08-2025,GlobalRaw Corp,Raw Materials,On-Contract,135,286.27,281.55,38646.45,38009.25,-637.2,03-09-2025,01-09-2025,0,Yes,No
+PO-2025-0104,16-01-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,14,939.41,1025.12,13151.74,14351.68,1199.94,22-01-2025,05-02-2025,14,No,No
+PO-2025-0105,17-03-2025,TechCore Systems,IT Hardware & Software,On-Contract,22,1178.05,1178.05,25917.1,25917.1,0,24-03-2025,24-03-2025,0,Yes,No
+PO-2025-0106,09-08-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,22,1276.37,1276.37,28080.14,28080.14,0,17-08-2025,15-08-2025,0,Yes,No
+PO-2025-0107,23-06-2025,Precision Parts Inc,Raw Materials,On-Contract,44,223.14,223.14,9818.16,9818.16,0,12-07-2025,12-07-2025,0,Yes,No
+PO-2025-0108,16-02-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,25,1408.19,1408.19,35204.75,35204.75,0,23-02-2025,21-02-2025,0,Yes,No
+PO-2025-0109,04-03-2025,TechCore Systems,IT Hardware & Software,On-Contract,15,1602.14,1602.14,24032.1,24032.1,0,22-03-2025,22-03-2025,0,Yes,No
+PO-2025-0110,19-04-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,11,307.55,307.55,3383.05,3383.05,0,28-04-2025,26-04-2025,0,Yes,No
+PO-2025-0111,15-10-2025,TechCore Systems,IT Hardware & Software,On-Contract,24,701.17,701.17,16828.08,16828.08,0,20-10-2025,20-10-2025,0,Yes,No
+PO-2025-0112,15-03-2025,GlobalRaw Corp,Raw Materials,On-Contract,27,150.28,150.28,4057.56,4057.56,0,01-04-2025,01-04-2025,0,Yes,No
+PO-2025-0113,16-06-2025,TechCore Systems,IT Hardware & Software,On-Contract,7,1431.65,1471.96,10021.55,10303.72,282.17,23-06-2025,21-06-2025,0,Yes,No
+PO-2025-0114,01-08-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,12,305.33,305.33,3663.96,3663.96,0,14-08-2025,14-08-2025,0,Yes,No
+PO-2025-0115,23-04-2025,TechCore Systems,IT Hardware & Software,On-Contract,2,606.63,606.63,1213.26,1213.26,0,10-05-2025,11-05-2025,1,No,No
+PO-2025-0116,12-09-2025,GlobalRaw Corp,Raw Materials,On-Contract,78,285.09,285.09,22237.02,22237.02,0,30-09-2025,29-09-2025,0,Yes,No
+PO-2025-0117,10-01-2025,GlobalRaw Corp,Raw Materials,On-Contract,129,309.22,309.22,39889.38,39889.38,0,29-01-2025,28-01-2025,0,Yes,No
+PO-2025-0118,13-11-2025,TechCore Systems,IT Hardware & Software,On-Contract,4,955.07,955.07,3820.28,3820.28,0,02-12-2025,01-12-2025,0,Yes,No
+PO-2025-0119,23-06-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,9,217.83,217.83,1960.47,1960.47,0,05-07-2025,03-07-2025,0,Yes,No
+PO-2025-0120,27-11-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,47,55.58,55.58,2612.26,2612.26,0,06-12-2025,04-12-2025,0,Yes,No
+PO-2025-0121,10-09-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,72,130.58,130.58,9401.76,9401.76,0,29-09-2025,29-09-2025,0,Yes,No
+PO-2025-0122,11-06-2025,Vertex Consulting,Professional Services,On-Contract,8,1447.08,1447.08,11576.64,11576.64,0,20-06-2025,19-06-2025,0,Yes,No
+PO-2025-0123,20-01-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,4,1267,1267,5068,5068,0,26-01-2025,25-01-2025,0,Yes,No
+PO-2025-0124,22-01-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,17,294.69,294.69,5009.73,5009.73,0,10-02-2025,20-02-2025,10,No,No
+PO-2025-0125,25-06-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,7,146.89,146.89,1028.23,1028.23,0,02-07-2025,30-06-2025,0,Yes,No
+PO-2025-0126,25-05-2025,TechCore Systems,IT Hardware & Software,On-Contract,23,1196.83,1196.83,27527.09,27527.09,0,11-06-2025,10-06-2025,0,Yes,No
+PO-2025-0127,26-05-2025,Reliance Freight Co,Logistics & Freight,On-Contract,14,300.01,300.01,4200.14,4200.14,0,08-06-2025,19-06-2025,11,No,No
+PO-2025-0128,20-07-2025,Reliance Freight Co,Logistics & Freight,Maverick,24,401.51,401.51,9636.24,9636.24,0,29-07-2025,27-07-2025,0,Yes,No
+PO-2025-0129,17-12-2025,Horizon Packaging,MRO Supplies,On-Contract,69,103.82,109.1,7163.58,7527.9,364.32,07-01-2026,07-01-2026,0,Yes,No
+PO-2025-0130,09-04-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,24,70.85,70.85,1700.4,1700.4,0,21-04-2025,24-04-2025,3,No,No
+PO-2025-0131,05-12-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,13,418.76,418.76,5443.88,5443.88,0,20-12-2025,20-12-2025,0,Yes,No
+PO-2025-0132,13-08-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,20,341.79,341.79,6835.8,6835.8,0,19-08-2025,19-08-2025,0,Yes,No
+PO-2025-0133,29-08-2025,Precision Parts Inc,Raw Materials,On-Contract,132,272.35,272.35,35950.2,35950.2,0,09-09-2025,09-09-2025,0,Yes,No
+PO-2025-0134,06-11-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,97,99.49,99.49,9650.53,9650.53,0,15-11-2025,16-11-2025,1,No,No
+PO-2025-0135,12-02-2025,GlobalRaw Corp,Raw Materials,On-Contract,57,394.25,394.25,22472.25,22472.25,0,22-02-2025,22-02-2025,0,Yes,No
+PO-2025-0136,01-08-2025,Horizon Packaging,MRO Supplies,On-Contract,45,84.86,88.46,3818.7,3980.7,162,07-08-2025,06-08-2025,0,Yes,No
+PO-2025-0137,21-06-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,75,132.89,132.89,9966.75,9966.75,0,30-06-2025,29-06-2025,0,Yes,Yes
+PO-2025-0138,12-05-2025,GlobalRaw Corp,Raw Materials,On-Contract,128,156.69,156.69,20056.32,20056.32,0,23-05-2025,23-05-2025,0,Yes,No
+PO-2025-0139,23-08-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,91,108.09,108.09,9836.19,9836.19,0,30-08-2025,29-08-2025,0,Yes,No
+PO-2025-0140,30-06-2025,GlobalRaw Corp,Raw Materials,On-Contract,41,292.75,292.75,12002.75,12002.75,0,12-07-2025,10-07-2025,0,Yes,No
+PO-2025-0141,11-01-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,22,880.32,880.32,19367.04,19367.04,0,28-01-2025,29-01-2025,1,No,No
+PO-2025-0142,03-12-2025,Precision Parts Inc,Raw Materials,On-Contract,105,164.03,164.03,17223.15,17223.15,0,11-12-2025,11-12-2025,0,Yes,No
+PO-2025-0143,23-12-2025,Reliance Freight Co,Logistics & Freight,On-Contract,9,472.22,456.19,4249.98,4105.71,-144.27,12-01-2026,10-01-2026,0,Yes,No
+PO-2025-0144,08-06-2025,TechCore Systems,IT Hardware & Software,On-Contract,17,679.97,679.97,11559.49,11559.49,0,29-06-2025,29-06-2025,0,Yes,No
+PO-2025-0145,19-06-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,32,320.16,320.16,10245.12,10245.12,0,02-07-2025,01-07-2025,0,Yes,No
+PO-2025-0146,12-09-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,10,1501.72,1468.79,15017.2,14687.9,-329.3,28-09-2025,07-10-2025,9,No,No
+PO-2025-0147,10-02-2025,TechCore Systems,IT Hardware & Software,On-Contract,16,1203.93,1203.93,19262.88,19262.88,0,25-02-2025,24-02-2025,0,Yes,No
+PO-2025-0148,30-06-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,9,261.22,261.22,2350.98,2350.98,0,18-07-2025,16-07-2025,0,Yes,No
+PO-2025-0149,08-11-2025,GlobalRaw Corp,Raw Materials,On-Contract,80,376.91,376.91,30152.8,30152.8,0,27-11-2025,25-11-2025,0,Yes,No
+PO-2025-0150,09-07-2025,Reliance Freight Co,Logistics & Freight,On-Contract,13,388.26,388.26,5047.38,5047.38,0,25-07-2025,23-07-2025,0,Yes,No
+PO-2025-0151,13-09-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,30,65.58,65.58,1967.4,1967.4,0,04-10-2025,04-10-2025,0,Yes,No
+PO-2025-0152,09-09-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,33,126.62,126.62,4178.46,4178.46,0,20-09-2025,18-09-2025,0,Yes,No
+PO-2025-0153,08-12-2025,Nova Office Solutions,Facilities & Maintenance,On-Contract,39,158.4,158.4,6177.6,6177.6,0,24-12-2025,24-12-2025,0,Yes,No
+PO-2025-0154,05-07-2025,GlobalRaw Corp,Raw Materials,On-Contract,55,198.12,198.12,10896.6,10896.6,0,26-07-2025,24-07-2025,0,Yes,No
+PO-2025-0155,08-03-2025,Nova Office Solutions,Facilities & Maintenance,On-Contract,50,274.09,274.09,13704.5,13704.5,0,15-03-2025,14-03-2025,0,Yes,No
+PO-2025-0156,25-11-2025,Vertex Consulting,Professional Services,On-Contract,9,1016.77,1016.77,9150.93,9150.93,0,02-12-2025,02-12-2025,0,Yes,No
+PO-2025-0157,10-08-2025,Vertex Consulting,Professional Services,On-Contract,2,1277.15,1277.15,2554.3,2554.3,0,31-08-2025,29-08-2025,0,Yes,No
+PO-2025-0158,23-09-2025,Horizon Packaging,MRO Supplies,On-Contract,40,123.43,123.43,4937.2,4937.2,0,07-10-2025,06-10-2025,0,Yes,No
+PO-2025-0159,28-03-2025,Vanguard IT Services,IT Hardware & Software,Maverick,25,1653,1653,41325,41325,0,06-04-2025,06-04-2025,0,Yes,No
+PO-2025-0160,25-11-2025,GlobalRaw Corp,Raw Materials,On-Contract,126,323.98,359.26,40821.48,45266.76,4445.28,08-12-2025,08-12-2025,0,Yes,No
+PO-2025-0161,06-05-2025,TechCore Systems,IT Hardware & Software,On-Contract,24,389.87,389.87,9356.88,9356.88,0,23-05-2025,21-05-2025,0,Yes,No
+PO-2025-0162,13-06-2025,TechCore Systems,IT Hardware & Software,On-Contract,13,1072.47,1072.47,13942.11,13942.11,0,29-06-2025,02-07-2025,3,No,No
+PO-2025-0163,26-01-2025,GlobalRaw Corp,Raw Materials,On-Contract,127,201.93,201.93,25645.11,25645.11,0,09-02-2025,23-02-2025,14,No,No
+PO-2025-0164,23-03-2025,TechCore Systems,IT Hardware & Software,On-Contract,17,1618.61,1618.61,27516.37,27516.37,0,12-04-2025,20-04-2025,8,No,No
+PO-2025-0165,26-10-2025,Precision Parts Inc,Raw Materials,On-Contract,146,317.18,317.18,46308.28,46308.28,0,11-11-2025,10-11-2025,0,Yes,Yes
+PO-2025-0166,10-03-2025,GlobalRaw Corp,Raw Materials,On-Contract,113,134.93,134.93,15247.09,15247.09,0,23-03-2025,22-03-2025,0,Yes,No
+PO-2025-0167,19-08-2025,TechCore Systems,IT Hardware & Software,On-Contract,23,1216.56,1216.56,27980.88,27980.88,0,01-09-2025,01-09-2025,0,Yes,No
+PO-2025-0168,07-07-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,30,375.04,387.68,11251.2,11630.4,379.2,16-07-2025,16-07-2025,0,Yes,No
+PO-2025-0169,07-11-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,12,543.75,543.75,6525,6525,0,28-11-2025,28-11-2025,0,Yes,No
+PO-2025-0170,30-09-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,75,151.44,151.44,11358,11358,0,20-10-2025,19-10-2025,0,Yes,No
+PO-2025-0171,19-12-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,98,146.35,146.35,14342.3,14342.3,0,24-12-2025,23-12-2025,0,Yes,No
+PO-2025-0172,19-11-2025,GlobalRaw Corp,Raw Materials,Maverick,82,130.42,130.42,10694.44,10694.44,0,06-12-2025,06-12-2025,0,Yes,No
+PO-2025-0173,20-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,140,408.03,393.4,57124.2,55076,-2048.2,31-12-2025,31-12-2025,0,Yes,No
+PO-2025-0174,27-09-2025,Reliance Freight Co,Logistics & Freight,On-Contract,34,560.46,560.46,19055.64,19055.64,0,14-10-2025,12-10-2025,0,Yes,No
+PO-2025-0175,21-12-2025,Reliance Freight Co,Logistics & Freight,On-Contract,20,275.55,275.55,5511,5511,0,03-01-2026,01-01-2026,0,Yes,No
+PO-2025-0176,20-12-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,86,169.72,169.72,14595.92,14595.92,0,09-01-2026,08-01-2026,0,Yes,No
+PO-2025-0177,22-07-2025,TechCore Systems,IT Hardware & Software,On-Contract,6,735.68,735.68,4414.08,4414.08,0,07-08-2025,20-08-2025,13,No,No
+PO-2025-0178,03-09-2025,Precision Parts Inc,Raw Materials,On-Contract,89,427.9,427.9,38083.1,38083.1,0,14-09-2025,14-09-2025,0,Yes,No
+PO-2025-0179,09-12-2025,Precision Parts Inc,Raw Materials,On-Contract,33,153.07,153.07,5051.31,5051.31,0,30-12-2025,28-12-2025,0,Yes,No
+PO-2025-0180,22-03-2025,Vertex Consulting,Professional Services,On-Contract,8,1475.81,1475.81,11806.48,11806.48,0,09-04-2025,08-04-2025,0,Yes,No
+PO-2025-0181,30-11-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,19,166.55,166.55,3164.45,3164.45,0,12-12-2025,12-12-2025,0,Yes,No
+PO-2025-0182,23-07-2025,Nova Office Solutions,Facilities & Maintenance,Maverick,23,316.72,341.04,7284.56,7843.92,559.36,12-08-2025,12-08-2025,0,Yes,No
+PO-2025-0183,25-11-2025,Precision Parts Inc,Raw Materials,On-Contract,149,274.45,274.45,40893.05,40893.05,0,16-12-2025,14-12-2025,0,Yes,No
+PO-2025-0184,06-04-2025,Precision Parts Inc,Raw Materials,On-Contract,69,177.91,177.91,12275.79,12275.79,0,11-04-2025,10-04-2025,0,Yes,No
+PO-2025-0185,09-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,142,226.79,226.79,32204.18,32204.18,0,17-12-2025,15-12-2025,0,Yes,No
+PO-2025-0186,04-06-2025,Horizon Packaging,MRO Supplies,On-Contract,103,61.63,61.63,6347.89,6347.89,0,09-06-2025,08-06-2025,0,Yes,No
+PO-2025-0187,27-12-2025,Horizon Packaging,MRO Supplies,On-Contract,52,81.97,81.97,4262.44,4262.44,0,10-01-2026,10-01-2026,0,Yes,No
+PO-2025-0188,11-07-2025,Nova Office Solutions,Facilities & Maintenance,On-Contract,39,296.54,296.54,11565.06,11565.06,0,29-07-2025,28-07-2025,0,Yes,No
+PO-2025-0189,27-09-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,24,167.17,167.17,4012.08,4012.08,0,16-10-2025,15-10-2025,0,Yes,No
+PO-2025-0190,26-03-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,12,456.13,456.13,5473.56,5473.56,0,10-04-2025,09-04-2025,0,Yes,No
+PO-2025-0191,09-03-2025,GlobalRaw Corp,Raw Materials,Maverick,34,304.4,304.4,10349.6,10349.6,0,30-03-2025,30-03-2025,0,Yes,No
+PO-2025-0192,22-04-2025,GlobalRaw Corp,Raw Materials,On-Contract,36,298.58,298.58,10748.88,10748.88,0,29-04-2025,28-04-2025,0,Yes,No
+PO-2025-0193,03-04-2025,Precision Parts Inc,Raw Materials,On-Contract,127,243.57,243.57,30933.39,30933.39,0,12-04-2025,12-04-2025,0,Yes,No
+PO-2025-0194,05-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,50,178.9,178.9,8945,8945,0,14-12-2025,13-12-2025,0,Yes,No
+PO-2025-0195,12-01-2025,GlobalRaw Corp,Raw Materials,On-Contract,128,295.54,295.54,37829.12,37829.12,0,26-01-2025,26-01-2025,0,Yes,No
+PO-2025-0196,27-02-2025,Horizon Packaging,MRO Supplies,On-Contract,93,143.74,138.88,13367.82,12915.84,-451.98,05-03-2025,04-03-2025,0,Yes,Yes
+PO-2025-0197,27-12-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,30,347.53,347.53,10425.9,10425.9,0,02-01-2026,31-12-2025,0,Yes,No
+PO-2025-0198,30-04-2025,Nova Office Solutions,Facilities & Maintenance,On-Contract,25,143.96,143.96,3599,3599,0,15-05-2025,15-05-2025,0,Yes,No
+PO-2025-0199,13-10-2025,Precision Parts Inc,Raw Materials,On-Contract,146,135.47,135.47,19778.62,19778.62,0,23-10-2025,22-10-2025,0,Yes,No
+PO-2025-0200,29-07-2025,Reliance Freight Co,Logistics & Freight,On-Contract,39,363.08,363.08,14160.12,14160.12,0,07-08-2025,05-08-2025,0,Yes,No
+PO-2025-0201,15-10-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,38,116.21,116.21,4415.98,4415.98,0,02-11-2025,11-11-2025,9,No,No
+PO-2025-0202,17-02-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,101,118.77,122.01,11995.77,12323.01,327.24,28-02-2025,27-02-2025,0,Yes,No
+PO-2025-0203,22-04-2025,Reliance Freight Co,Logistics & Freight,On-Contract,24,580.66,646.69,13935.84,15520.56,1584.72,12-05-2025,11-05-2025,0,Yes,No
+PO-2025-0204,03-09-2025,Nova Office Solutions,Facilities & Maintenance,On-Contract,18,187.09,187.09,3367.62,3367.62,0,15-09-2025,15-09-2025,0,Yes,No
+PO-2025-0205,07-06-2025,Reliance Freight Co,Logistics & Freight,On-Contract,34,194.37,194.37,6608.58,6608.58,0,20-06-2025,19-06-2025,0,Yes,No
+PO-2025-0206,31-07-2025,TechCore Systems,IT Hardware & Software,On-Contract,25,518.88,518.88,12972,12972,0,06-08-2025,04-08-2025,0,Yes,No
+PO-2025-0207,18-06-2025,GlobalRaw Corp,Raw Materials,On-Contract,147,301.71,301.71,44351.37,44351.37,0,30-06-2025,28-06-2025,0,Yes,No
+PO-2025-0208,09-09-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,36,46.69,46.69,1680.84,1680.84,0,28-09-2025,27-09-2025,0,Yes,No
+PO-2025-0209,26-09-2025,Horizon Packaging,MRO Supplies,On-Contract,119,128.57,128.57,15299.83,15299.83,0,02-10-2025,30-09-2025,0,Yes,No
+PO-2025-0210,05-01-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,22,120.76,120.76,2656.72,2656.72,0,16-01-2025,15-01-2025,0,Yes,No
+PO-2025-0211,10-10-2025,GlobalRaw Corp,Raw Materials,On-Contract,90,296.79,296.79,26711.1,26711.1,0,28-10-2025,28-10-2025,0,Yes,No
+PO-2025-0212,02-04-2025,Horizon Packaging,MRO Supplies,On-Contract,34,62.35,62.35,2119.9,2119.9,0,10-04-2025,19-04-2025,9,No,No
+PO-2025-0213,27-07-2025,GlobalRaw Corp,Raw Materials,On-Contract,77,218.99,218.99,16862.23,16862.23,0,15-08-2025,15-08-2025,0,Yes,No
+PO-2025-0214,27-07-2025,GlobalRaw Corp,Raw Materials,On-Contract,34,330.13,330.13,11224.42,11224.42,0,13-08-2025,12-08-2025,0,Yes,No
+PO-2025-0215,18-02-2025,TechCore Systems,IT Hardware & Software,On-Contract,8,1651.91,1651.91,13215.28,13215.28,0,11-03-2025,09-03-2025,0,Yes,No
+PO-2025-0216,24-05-2025,Reliance Freight Co,Logistics & Freight,On-Contract,6,582.66,582.66,3495.96,3495.96,0,30-05-2025,29-05-2025,0,Yes,No
+PO-2025-0217,25-03-2025,GlobalRaw Corp,Raw Materials,On-Contract,104,246.67,246.67,25653.68,25653.68,0,06-04-2025,05-04-2025,0,Yes,No
+PO-2025-0218,27-06-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,24,77.79,77.79,1866.96,1866.96,0,03-07-2025,01-07-2025,0,Yes,No
+PO-2025-0219,20-05-2025,GlobalRaw Corp,Raw Materials,On-Contract,116,262.51,262.51,30451.16,30451.16,0,08-06-2025,07-06-2025,0,Yes,No
+PO-2025-0220,07-02-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,106,146.5,146.5,15529,15529,0,14-02-2025,13-02-2025,0,Yes,No
+PO-2025-0221,16-08-2025,Horizon Packaging,MRO Supplies,On-Contract,31,38.53,38.53,1194.43,1194.43,0,01-09-2025,30-08-2025,0,Yes,No
+PO-2025-0222,11-10-2025,GlobalRaw Corp,Raw Materials,On-Contract,118,124.07,124.07,14640.26,14640.26,0,18-10-2025,17-10-2025,0,Yes,No
+PO-2025-0223,05-05-2025,Nova Office Solutions,Facilities & Maintenance,Maverick,15,117.49,117.49,1762.35,1762.35,0,26-05-2025,25-05-2025,0,Yes,No
+PO-2025-0224,05-09-2025,TechCore Systems,IT Hardware & Software,On-Contract,25,1237.55,1237.55,30938.75,30938.75,0,12-09-2025,10-09-2025,0,Yes,No
+PO-2025-0225,20-06-2025,Horizon Packaging,MRO Supplies,On-Contract,71,76.88,76.88,5458.48,5458.48,0,07-07-2025,06-07-2025,0,Yes,No
+PO-2025-0226,22-12-2025,TechCore Systems,IT Hardware & Software,On-Contract,14,1753.09,1753.09,24543.26,24543.26,0,02-01-2026,31-12-2025,0,Yes,No
+PO-2025-0227,12-07-2025,Precision Parts Inc,Raw Materials,On-Contract,113,157.58,157.58,17806.54,17806.54,0,25-07-2025,01-08-2025,7,No,No
+PO-2025-0228,25-08-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,9,518.53,518.53,4666.77,4666.77,0,05-09-2025,04-09-2025,0,Yes,No
+PO-2025-0229,04-12-2025,Precision Parts Inc,Raw Materials,On-Contract,38,268.19,268.19,10191.22,10191.22,0,13-12-2025,12-12-2025,0,Yes,No
+PO-2025-0230,03-08-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,49,321.79,321.79,15767.71,15767.71,0,09-08-2025,08-08-2025,0,Yes,No
+PO-2025-0231,01-07-2025,Reliance Freight Co,Logistics & Freight,Maverick,30,585.07,585.07,17552.1,17552.1,0,11-07-2025,09-07-2025,0,Yes,No
+PO-2025-0232,23-09-2025,Precision Parts Inc,Raw Materials,On-Contract,138,374.87,374.87,51732.06,51732.06,0,05-10-2025,04-10-2025,0,Yes,Yes
+PO-2025-0233,01-08-2025,GlobalRaw Corp,Raw Materials,On-Contract,56,234.95,234.95,13157.2,13157.2,0,08-08-2025,08-08-2025,0,Yes,No
+PO-2025-0234,23-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,31,387.36,387.36,12008.16,12008.16,0,11-01-2026,10-01-2026,0,Yes,No
+PO-2025-0235,05-05-2025,GlobalRaw Corp,Raw Materials,On-Contract,104,304.75,304.75,31694,31694,0,26-05-2025,24-05-2025,0,Yes,No
+PO-2025-0236,10-08-2025,Reliance Freight Co,Logistics & Freight,On-Contract,17,352.31,340.49,5989.27,5788.33,-200.94,27-08-2025,27-08-2025,0,Yes,No
+PO-2025-0237,23-10-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,38,81.7,81.7,3104.6,3104.6,0,31-10-2025,31-10-2025,0,Yes,No
+PO-2025-0238,10-06-2025,Vertex Consulting,Professional Services,On-Contract,2,1021.89,1021.89,2043.78,2043.78,0,27-06-2025,27-06-2025,0,Yes,No
+PO-2025-0239,11-11-2025,TechCore Systems,IT Hardware & Software,On-Contract,5,657.86,657.86,3289.3,3289.3,0,18-11-2025,17-11-2025,0,Yes,No
+PO-2025-0240,22-10-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,39,462.04,462.04,18019.56,18019.56,0,08-11-2025,07-11-2025,0,Yes,No
+PO-2025-0241,11-06-2025,GlobalRaw Corp,Raw Materials,On-Contract,22,279.92,279.92,6158.24,6158.24,0,30-06-2025,29-06-2025,0,Yes,No
+PO-2025-0242,09-09-2025,TechCore Systems,IT Hardware & Software,On-Contract,17,550.88,550.88,9364.96,9364.96,0,27-09-2025,26-09-2025,0,Yes,No
+PO-2025-0243,28-05-2025,Precision Parts Inc,Raw Materials,On-Contract,146,301.41,310.88,44005.86,45388.48,1382.62,07-06-2025,17-06-2025,10,No,No
+PO-2025-0244,22-01-2025,TechCore Systems,IT Hardware & Software,On-Contract,5,1403.98,1403.98,7019.9,7019.9,0,10-02-2025,09-02-2025,0,Yes,No
+PO-2025-0245,14-02-2025,Precision Parts Inc,Raw Materials,On-Contract,80,189.26,189.26,15140.8,15140.8,0,05-03-2025,07-03-2025,2,No,No
+PO-2025-0246,12-11-2025,TechCore Systems,IT Hardware & Software,On-Contract,3,1155.11,1155.11,3465.33,3465.33,0,21-11-2025,19-11-2025,0,Yes,No
+PO-2025-0247,21-10-2025,TechCore Systems,IT Hardware & Software,On-Contract,23,1522.77,1522.77,35023.71,35023.71,0,03-11-2025,12-11-2025,9,No,No
+PO-2025-0248,02-12-2025,Precision Parts Inc,Raw Materials,On-Contract,83,168.26,168.26,13965.58,13965.58,0,11-12-2025,09-12-2025,0,Yes,No
+PO-2025-0249,20-11-2025,GlobalRaw Corp,Raw Materials,On-Contract,135,144.92,144.92,19564.2,19564.2,0,03-12-2025,02-12-2025,0,Yes,No
+PO-2025-0250,08-07-2025,Reliance Freight Co,Logistics & Freight,On-Contract,5,541.01,541.01,2705.05,2705.05,0,27-07-2025,02-08-2025,6,No,No
+PO-2025-0251,02-02-2025,Reliance Freight Co,Logistics & Freight,On-Contract,18,372.62,372.62,6707.16,6707.16,0,19-02-2025,18-02-2025,0,Yes,No
+PO-2025-0252,25-06-2025,PrimeMRO Solutions,MRO Supplies,Maverick,115,154.69,172.16,17789.35,19798.4,2009.05,01-07-2025,01-07-2025,0,Yes,No
+PO-2025-0253,08-08-2025,Nova Office Solutions,Facilities & Maintenance,Maverick,46,161.5,161.5,7429,7429,0,19-08-2025,22-08-2025,3,No,No
+PO-2025-0254,07-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,98,359.58,359.58,35238.84,35238.84,0,17-12-2025,17-12-2025,0,Yes,No
+PO-2025-0255,09-02-2025,Precision Parts Inc,Raw Materials,On-Contract,133,123.06,123.06,16366.98,16366.98,0,18-02-2025,18-02-2025,0,Yes,No
+PO-2025-0256,06-02-2025,GlobalRaw Corp,Raw Materials,On-Contract,46,154.06,154.06,7086.76,7086.76,0,18-02-2025,18-02-2025,0,Yes,No
+PO-2025-0257,25-11-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,5,244.79,244.79,1223.95,1223.95,0,04-12-2025,04-12-2025,0,Yes,No
+PO-2025-0258,12-11-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,11,117.8,117.8,1295.8,1295.8,0,01-12-2025,29-11-2025,0,Yes,No
+PO-2025-0259,07-05-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,85,118.15,118.15,10042.75,10042.75,0,20-05-2025,18-05-2025,0,Yes,No
+PO-2025-0260,04-06-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,39,140.92,139.08,5495.88,5424.12,-71.76,15-06-2025,15-06-2025,0,Yes,No
+PO-2025-0261,13-09-2025,GlobalRaw Corp,Raw Materials,On-Contract,112,428.2,428.2,47958.4,47958.4,0,20-09-2025,18-09-2025,0,Yes,No
+PO-2025-0262,30-08-2025,Reliance Freight Co,Logistics & Freight,On-Contract,5,267.98,274.96,1339.9,1374.8,34.9,06-09-2025,04-09-2025,0,Yes,No
+PO-2025-0263,14-09-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,10,438.24,438.24,4382.4,4382.4,0,02-10-2025,01-10-2025,0,Yes,No
+PO-2025-0264,21-03-2025,Horizon Packaging,MRO Supplies,On-Contract,112,154.35,151.41,17287.2,16957.92,-329.28,05-04-2025,05-04-2025,0,Yes,No
+PO-2025-0265,14-02-2025,GlobalRaw Corp,Raw Materials,On-Contract,34,222.07,222.07,7550.38,7550.38,0,04-03-2025,04-03-2025,0,Yes,No
+PO-2025-0266,25-03-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,81,146.36,146.36,11855.16,11855.16,0,14-04-2025,23-04-2025,9,No,No
+PO-2025-0267,02-03-2025,Precision Parts Inc,Raw Materials,On-Contract,89,292.87,292.87,26065.43,26065.43,0,07-03-2025,06-03-2025,0,Yes,No
+PO-2025-0268,29-01-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,28,220.79,220.79,6182.12,6182.12,0,18-02-2025,16-02-2025,0,Yes,No
+PO-2025-0269,02-01-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,46,32.13,32.13,1477.98,1477.98,0,08-01-2025,06-01-2025,0,Yes,No
+PO-2025-0270,02-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,126,422.23,422.23,53200.98,53200.98,0,20-12-2025,18-12-2025,0,Yes,No
+PO-2025-0271,27-01-2025,Reliance Freight Co,Logistics & Freight,On-Contract,7,579.34,617.87,4055.38,4325.09,269.71,06-02-2025,06-02-2025,0,Yes,No
+PO-2025-0272,11-10-2025,TechCore Systems,IT Hardware & Software,On-Contract,11,1145.71,1145.71,12602.81,12602.81,0,30-10-2025,28-10-2025,0,Yes,No
+PO-2025-0273,11-04-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,2,649.5,649.5,1299,1299,0,23-04-2025,22-04-2025,0,Yes,No
+PO-2025-0274,03-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,98,154.3,154.3,15121.4,15121.4,0,20-12-2025,20-12-2025,0,Yes,No
+PO-2025-0275,31-12-2025,Nova Office Solutions,Facilities & Maintenance,On-Contract,38,191.53,191.53,7278.14,7278.14,0,13-01-2026,11-01-2026,0,Yes,No
+PO-2025-0276,23-11-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,3,952.47,952.47,2857.41,2857.41,0,10-12-2025,10-12-2025,0,Yes,No
+PO-2025-0277,25-12-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,44,36.58,36.58,1609.52,1609.52,0,09-01-2026,08-01-2026,0,Yes,No
+PO-2025-0278,27-08-2025,GlobalRaw Corp,Raw Materials,On-Contract,111,438.33,438.33,48654.63,48654.63,0,11-09-2025,11-09-2025,0,Yes,No
+PO-2025-0279,18-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,30,190.96,190.96,5728.8,5728.8,0,01-01-2026,01-01-2026,0,Yes,No
+PO-2025-0280,26-01-2025,TechCore Systems,IT Hardware & Software,On-Contract,2,1728.14,1728.14,3456.28,3456.28,0,09-02-2025,07-02-2025,0,Yes,No
+PO-2025-0281,13-03-2025,GlobalRaw Corp,Raw Materials,On-Contract,53,185.38,185.38,9825.14,9825.14,0,21-03-2025,19-03-2025,0,Yes,No
+PO-2025-0282,08-02-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,33,514.18,514.18,16967.94,16967.94,0,13-02-2025,17-02-2025,4,No,No
+PO-2025-0283,26-01-2025,Horizon Packaging,MRO Supplies,On-Contract,120,137.29,137.29,16474.8,16474.8,0,05-02-2025,12-02-2025,7,No,No
+PO-2025-0284,21-05-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,7,245.81,245.81,1720.67,1720.67,0,03-06-2025,01-06-2025,0,Yes,No
+PO-2025-0285,14-02-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,8,1263.98,1263.98,10111.84,10111.84,0,27-02-2025,26-02-2025,0,Yes,No
+PO-2025-0286,15-07-2025,GlobalRaw Corp,Raw Materials,On-Contract,108,421.18,421.18,45487.44,45487.44,0,31-07-2025,30-07-2025,0,Yes,No
+PO-2025-0287,24-05-2025,Precision Parts Inc,Raw Materials,Maverick,111,373.06,373.06,41409.66,41409.66,0,30-05-2025,07-06-2025,8,No,No
+PO-2025-0288,29-01-2025,Precision Parts Inc,Raw Materials,On-Contract,110,428.62,428.62,47148.2,47148.2,0,10-02-2025,09-02-2025,0,Yes,No
+PO-2025-0289,03-07-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,87,112.36,112.36,9775.32,9775.32,0,08-07-2025,07-07-2025,0,Yes,No
+PO-2025-0290,08-06-2025,Vanguard IT Services,IT Hardware & Software,Maverick,3,648.94,648.94,1946.82,1946.82,0,18-06-2025,16-06-2025,0,Yes,No
+PO-2025-0291,08-03-2025,Precision Parts Inc,Raw Materials,On-Contract,35,127.23,127.23,4453.05,4453.05,0,23-03-2025,22-03-2025,0,Yes,No
+PO-2025-0292,07-02-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,30,238.22,238.22,7146.6,7146.6,0,23-02-2025,23-02-2025,0,Yes,No
+PO-2025-0293,24-11-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,24,1753.11,1753.11,42074.64,42074.64,0,14-12-2025,12-12-2025,0,Yes,No
+PO-2025-0294,31-03-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,23,207.31,207.31,4768.13,4768.13,0,17-04-2025,17-04-2025,0,Yes,No
+PO-2025-0295,18-10-2025,Nova Office Solutions,Facilities & Maintenance,Maverick,44,139.64,139.64,6144.16,6144.16,0,24-10-2025,23-10-2025,0,Yes,No
+PO-2025-0296,13-06-2025,Precision Parts Inc,Raw Materials,Maverick,105,267.39,267.39,28075.95,28075.95,0,23-06-2025,21-06-2025,0,Yes,No
+PO-2025-0297,01-01-2025,GlobalRaw Corp,Raw Materials,On-Contract,127,439.8,439.8,55854.6,55854.6,0,07-01-2025,07-01-2025,0,Yes,No
+PO-2025-0298,03-09-2025,GlobalRaw Corp,Raw Materials,On-Contract,28,217.32,217.32,6084.96,6084.96,0,15-09-2025,13-09-2025,0,Yes,No
+PO-2025-0299,08-02-2025,TechCore Systems,IT Hardware & Software,On-Contract,17,1356.76,1356.76,23064.92,23064.92,0,15-02-2025,15-02-2025,0,Yes,No
+PO-2025-0300,19-06-2025,GlobalRaw Corp,Raw Materials,On-Contract,87,338,338,29406,29406,0,30-06-2025,07-07-2025,7,No,No
+PO-2025-0301,28-01-2025,Vanguard IT Services,IT Hardware & Software,Maverick,11,1535.85,1535.85,16894.35,16894.35,0,13-02-2025,11-02-2025,0,Yes,No
+PO-2025-0302,11-02-2025,Reliance Freight Co,Logistics & Freight,On-Contract,30,361.93,361.93,10857.9,10857.9,0,03-03-2025,08-03-2025,5,No,No
+PO-2025-0303,15-07-2025,TechCore Systems,IT Hardware & Software,On-Contract,10,959.61,959.61,9596.1,9596.1,0,31-07-2025,29-07-2025,0,Yes,No
+PO-2025-0304,19-02-2025,Reliance Freight Co,Logistics & Freight,On-Contract,31,586.82,586.82,18191.42,18191.42,0,26-02-2025,26-02-2025,0,Yes,No
+PO-2025-0305,02-10-2025,TechCore Systems,IT Hardware & Software,Maverick,17,748.28,748.28,12720.76,12720.76,0,22-10-2025,20-10-2025,0,Yes,No
+PO-2025-0306,20-10-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,16,577.08,577.08,9233.28,9233.28,0,29-10-2025,28-10-2025,0,Yes,No
+PO-2025-0307,16-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,57,395.26,395.26,22529.82,22529.82,0,03-01-2026,03-01-2026,0,Yes,No
+PO-2025-0308,23-07-2025,TechCore Systems,IT Hardware & Software,On-Contract,16,1675.74,1826.63,26811.84,29226.08,2414.24,07-08-2025,07-08-2025,0,Yes,No
+PO-2025-0309,18-03-2025,GlobalRaw Corp,Raw Materials,On-Contract,45,425.23,425.23,19135.35,19135.35,0,27-03-2025,27-03-2025,0,Yes,No
+PO-2025-0310,30-07-2025,TechCore Systems,IT Hardware & Software,On-Contract,20,1213.44,1271.13,24268.8,25422.6,1153.8,12-08-2025,11-08-2025,0,Yes,No
+PO-2025-0311,20-01-2025,Reliance Freight Co,Logistics & Freight,On-Contract,20,172.18,172.18,3443.6,3443.6,0,06-02-2025,12-02-2025,6,No,No
+PO-2025-0312,09-06-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,102,40.22,40.22,4102.44,4102.44,0,22-06-2025,22-06-2025,0,Yes,No
+PO-2025-0313,18-05-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,39,93.47,93.47,3645.33,3645.33,0,05-06-2025,03-06-2025,0,Yes,No
+PO-2025-0314,29-01-2025,TechCore Systems,IT Hardware & Software,On-Contract,11,1364.35,1364.35,15007.85,15007.85,0,19-02-2025,17-02-2025,0,Yes,No
+PO-2025-0315,13-04-2025,GlobalRaw Corp,Raw Materials,On-Contract,32,422.95,422.95,13534.4,13534.4,0,19-04-2025,18-04-2025,0,Yes,No
+PO-2025-0316,05-03-2025,Reliance Freight Co,Logistics & Freight,On-Contract,33,229.91,229.91,7587.03,7587.03,0,10-03-2025,09-03-2025,0,Yes,No
+PO-2025-0317,19-12-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,8,123.98,123.98,991.84,991.84,0,26-12-2025,25-12-2025,0,Yes,No
+PO-2025-0318,18-05-2025,Reliance Freight Co,Logistics & Freight,On-Contract,5,363.34,376.9,1816.7,1884.5,67.8,05-06-2025,05-06-2025,0,Yes,No
+PO-2025-0319,06-06-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,27,356.55,356.55,9626.85,9626.85,0,19-06-2025,18-06-2025,0,Yes,No
+PO-2025-0320,04-01-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,28,402.66,402.66,11274.48,11274.48,0,25-01-2025,08-02-2025,14,No,No
+PO-2025-0321,22-05-2025,TechCore Systems,IT Hardware & Software,On-Contract,22,1366.64,1366.64,30066.08,30066.08,0,06-06-2025,05-06-2025,0,Yes,No
+PO-2025-0322,04-11-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,13,274.75,274.75,3571.75,3571.75,0,21-11-2025,21-11-2025,0,Yes,No
+PO-2025-0323,19-01-2025,TechCore Systems,IT Hardware & Software,On-Contract,9,1329.48,1329.48,11965.32,11965.32,0,30-01-2025,30-01-2025,0,Yes,No
+PO-2025-0324,29-03-2025,TechCore Systems,IT Hardware & Software,On-Contract,6,1411.38,1411.38,8468.28,8468.28,0,08-04-2025,07-04-2025,0,Yes,No
+PO-2025-0325,02-12-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,24,193.53,193.53,4644.72,4644.72,0,09-12-2025,07-12-2025,0,Yes,No
+PO-2025-0326,28-01-2025,GlobalRaw Corp,Raw Materials,On-Contract,148,159.54,159.54,23611.92,23611.92,0,04-02-2025,02-02-2025,0,Yes,No
+PO-2025-0327,13-04-2025,GlobalRaw Corp,Raw Materials,On-Contract,137,167.26,167.26,22914.62,22914.62,0,28-04-2025,28-04-2025,0,Yes,No
+PO-2025-0328,10-06-2025,Nova Office Solutions,Facilities & Maintenance,On-Contract,18,285.52,313.06,5139.36,5635.08,495.72,16-06-2025,15-06-2025,0,Yes,No
+PO-2025-0329,11-11-2025,GlobalRaw Corp,Raw Materials,On-Contract,129,438.56,423.64,56574.24,54649.56,-1924.68,29-11-2025,28-11-2025,0,Yes,Yes
+PO-2025-0330,29-09-2025,TechCore Systems,IT Hardware & Software,On-Contract,22,1400.4,1400.4,30808.8,30808.8,0,10-10-2025,08-10-2025,0,Yes,No
+PO-2025-0331,06-06-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,11,1722.7,1722.7,18949.7,18949.7,0,16-06-2025,14-06-2025,0,Yes,No
+PO-2025-0332,10-03-2025,Reliance Freight Co,Logistics & Freight,On-Contract,27,487.55,541.52,13163.85,14621.04,1457.19,25-03-2025,02-04-2025,8,No,Yes
+PO-2025-0333,09-03-2025,Precision Parts Inc,Raw Materials,Maverick,149,175.76,175.76,26188.24,26188.24,0,20-03-2025,20-03-2025,0,Yes,No
+PO-2025-0334,01-10-2025,Precision Parts Inc,Raw Materials,On-Contract,47,335.68,365.55,15776.96,17180.85,1403.89,07-10-2025,05-10-2025,0,Yes,No
+PO-2025-0335,31-08-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,5,285.5,285.5,1427.5,1427.5,0,09-09-2025,09-09-2025,0,Yes,No
+PO-2025-0336,23-02-2025,GlobalRaw Corp,Raw Materials,On-Contract,92,157.62,157.62,14501.04,14501.04,0,16-03-2025,14-03-2025,0,Yes,No
+PO-2025-0337,14-04-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,15,167.73,167.73,2515.95,2515.95,0,30-04-2025,29-04-2025,0,Yes,No
+PO-2025-0338,10-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,146,169.22,169.22,24706.12,24706.12,0,17-12-2025,17-12-2025,0,Yes,No
+PO-2025-0339,29-04-2025,Precision Parts Inc,Raw Materials,Maverick,87,273.21,283.45,23769.27,24660.15,890.88,18-05-2025,23-05-2025,5,No,No
+PO-2025-0340,10-06-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,112,163,168.52,18256,18874.24,618.24,28-06-2025,26-06-2025,0,Yes,No
+PO-2025-0341,15-11-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,28,300.04,300.04,8401.12,8401.12,0,28-11-2025,26-11-2025,0,Yes,No
+PO-2025-0342,02-09-2025,TechCore Systems,IT Hardware & Software,On-Contract,5,498.77,498.77,2493.85,2493.85,0,20-09-2025,18-09-2025,0,Yes,No
+PO-2025-0343,05-09-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,27,245.07,245.07,6616.89,6616.89,0,24-09-2025,23-09-2025,0,Yes,No
+PO-2025-0344,07-09-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,3,395,389.49,1185,1168.47,-16.53,15-09-2025,23-09-2025,8,No,No
+PO-2025-0345,25-04-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,104,120.83,120.83,12566.32,12566.32,0,10-05-2025,10-05-2025,0,Yes,No
+PO-2025-0346,18-03-2025,Reliance Freight Co,Logistics & Freight,Maverick,37,531.98,531.98,19683.26,19683.26,0,24-03-2025,22-03-2025,0,Yes,No
+PO-2025-0347,23-05-2025,Precision Parts Inc,Raw Materials,On-Contract,116,253.08,253.08,29357.28,29357.28,0,29-05-2025,29-05-2025,0,Yes,No
+PO-2025-0348,17-08-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,110,126.27,134,13889.7,14740,850.3,01-09-2025,31-08-2025,0,Yes,Yes
+PO-2025-0349,06-11-2025,GlobalRaw Corp,Raw Materials,On-Contract,72,336.02,336.02,24193.44,24193.44,0,20-11-2025,20-11-2025,0,Yes,No
+PO-2025-0350,19-06-2025,PrimeMRO Solutions,MRO Supplies,Maverick,106,95.14,103.31,10084.84,10950.86,866.02,09-07-2025,08-07-2025,0,Yes,No
+PO-2025-0351,30-05-2025,Reliance Freight Co,Logistics & Freight,On-Contract,7,553.59,553.59,3875.13,3875.13,0,20-06-2025,18-06-2025,0,Yes,No
+PO-2025-0352,11-04-2025,Precision Parts Inc,Raw Materials,Maverick,75,270.83,270.83,20312.25,20312.25,0,22-04-2025,21-04-2025,0,Yes,No
+PO-2025-0353,11-12-2025,Horizon Packaging,MRO Supplies,On-Contract,73,127.06,127.06,9275.38,9275.38,0,19-12-2025,18-12-2025,0,Yes,No
+PO-2025-0354,10-08-2025,GlobalRaw Corp,Raw Materials,On-Contract,64,361.06,361.06,23107.84,23107.84,0,30-08-2025,28-08-2025,0,Yes,No
+PO-2025-0355,16-07-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,9,710.39,710.39,6393.51,6393.51,0,03-08-2025,15-08-2025,12,No,No
+PO-2025-0356,25-12-2025,TechCore Systems,IT Hardware & Software,On-Contract,19,1591.06,1591.06,30230.14,30230.14,0,15-01-2026,15-01-2026,0,Yes,No
+PO-2025-0357,29-05-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,16,376.75,376.75,6028,6028,0,14-06-2025,17-06-2025,3,No,No
+PO-2025-0358,20-10-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,11,1616.22,1556.73,17778.42,17124.03,-654.39,07-11-2025,07-11-2025,0,Yes,No
+PO-2025-0359,17-05-2025,GlobalRaw Corp,Raw Materials,On-Contract,84,168.32,168.32,14138.88,14138.88,0,27-05-2025,07-06-2025,11,No,No
+PO-2025-0360,20-08-2025,TechCore Systems,IT Hardware & Software,On-Contract,25,1142.83,1142.83,28570.75,28570.75,0,28-08-2025,28-08-2025,0,Yes,No
+PO-2025-0361,23-12-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,63,85.07,85.07,5359.41,5359.41,0,06-01-2026,04-01-2026,0,Yes,No
+PO-2025-0362,09-05-2025,GlobalRaw Corp,Raw Materials,On-Contract,77,420.79,420.79,32400.83,32400.83,0,20-05-2025,19-05-2025,0,Yes,No
+PO-2025-0363,10-04-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,9,234.14,234.14,2107.26,2107.26,0,24-04-2025,24-04-2025,0,Yes,No
+PO-2025-0364,08-03-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,5,298.75,298.75,1493.75,1493.75,0,18-03-2025,17-03-2025,0,Yes,No
+PO-2025-0365,17-11-2025,GlobalRaw Corp,Raw Materials,On-Contract,111,144.05,144.05,15989.55,15989.55,0,01-12-2025,01-12-2025,0,Yes,No
+PO-2025-0366,23-03-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,26,79.16,79.16,2058.16,2058.16,0,10-04-2025,09-04-2025,0,Yes,No
+PO-2025-0367,13-11-2025,Horizon Packaging,MRO Supplies,On-Contract,120,141.58,141.58,16989.6,16989.6,0,04-12-2025,04-12-2025,0,Yes,No
+PO-2025-0368,15-11-2025,Reliance Freight Co,Logistics & Freight,On-Contract,25,321.62,321.62,8040.5,8040.5,0,27-11-2025,08-12-2025,11,No,No
+PO-2025-0369,22-09-2025,GlobalRaw Corp,Raw Materials,On-Contract,134,280.65,280.65,37607.1,37607.1,0,08-10-2025,08-10-2025,0,Yes,No
+PO-2025-0370,03-10-2025,GlobalRaw Corp,Raw Materials,On-Contract,74,405.43,405.43,30001.82,30001.82,0,08-10-2025,06-10-2025,0,Yes,No
+PO-2025-0371,11-08-2025,Vertex Consulting,Professional Services,Maverick,1,1188.84,1188.84,1188.84,1188.84,0,18-08-2025,16-08-2025,0,Yes,No
+PO-2025-0372,22-10-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,29,353.01,353.01,10237.29,10237.29,0,03-11-2025,10-11-2025,7,No,No
+PO-2025-0373,13-11-2025,GlobalRaw Corp,Raw Materials,On-Contract,31,351.29,351.29,10889.99,10889.99,0,20-11-2025,20-11-2025,0,Yes,No
+PO-2025-0374,14-02-2025,TechCore Systems,IT Hardware & Software,On-Contract,14,892.67,892.67,12497.38,12497.38,0,28-02-2025,27-02-2025,0,Yes,No
+PO-2025-0375,07-10-2025,TechCore Systems,IT Hardware & Software,On-Contract,11,1315.93,1315.93,14475.23,14475.23,0,21-10-2025,24-10-2025,3,No,No
+PO-2025-0376,11-10-2025,Horizon Packaging,MRO Supplies,On-Contract,88,117.48,117.48,10338.24,10338.24,0,20-10-2025,18-10-2025,0,Yes,No
+PO-2025-0377,26-06-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,37,118.46,118.46,4383.02,4383.02,0,07-07-2025,07-07-2025,0,Yes,No
+PO-2025-0378,18-10-2025,Reliance Freight Co,Logistics & Freight,On-Contract,34,440.1,478.46,14963.4,16267.64,1304.24,24-10-2025,02-11-2025,9,No,No
+PO-2025-0379,19-06-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,20,195.02,195.02,3900.4,3900.4,0,05-07-2025,05-07-2025,0,Yes,No
+PO-2025-0380,06-06-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,25,581.4,581.4,14535,14535,0,15-06-2025,14-06-2025,0,Yes,No
+PO-2025-0381,22-05-2025,Reliance Freight Co,Logistics & Freight,On-Contract,26,545.05,545.05,14171.3,14171.3,0,07-06-2025,07-06-2025,0,Yes,No
+PO-2025-0382,07-11-2025,GlobalRaw Corp,Raw Materials,Maverick,70,206.87,199.06,14480.9,13934.2,-546.7,14-11-2025,12-11-2025,0,Yes,No
+PO-2025-0383,25-10-2025,GlobalRaw Corp,Raw Materials,On-Contract,29,302.03,302.03,8758.87,8758.87,0,11-11-2025,09-11-2025,0,Yes,No
+PO-2025-0384,25-04-2025,TechCore Systems,IT Hardware & Software,On-Contract,18,435.83,421.52,7844.94,7587.36,-257.58,09-05-2025,09-05-2025,0,Yes,No
+PO-2025-0385,21-09-2025,Reliance Freight Co,Logistics & Freight,On-Contract,14,481.16,481.16,6736.24,6736.24,0,30-09-2025,28-09-2025,0,Yes,No
+PO-2025-0386,09-07-2025,GlobalRaw Corp,Raw Materials,Maverick,112,248.07,248.07,27783.84,27783.84,0,21-07-2025,19-07-2025,0,Yes,No
+PO-2025-0387,24-09-2025,GlobalRaw Corp,Raw Materials,On-Contract,64,244.3,244.3,15635.2,15635.2,0,07-10-2025,06-10-2025,0,Yes,No
+PO-2025-0388,25-04-2025,Precision Parts Inc,Raw Materials,On-Contract,144,381.58,376.41,54947.52,54203.04,-744.48,16-05-2025,15-05-2025,0,Yes,No
+PO-2025-0389,24-05-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,28,420.91,420.91,11785.48,11785.48,0,04-06-2025,02-06-2025,0,Yes,No
+PO-2025-0390,12-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,61,333.6,333.6,20349.6,20349.6,0,01-01-2026,01-01-2026,0,Yes,No
+PO-2025-0391,20-09-2025,GlobalRaw Corp,Raw Materials,On-Contract,34,174.89,174.89,5946.26,5946.26,0,26-09-2025,24-09-2025,0,Yes,No
+PO-2025-0392,05-12-2025,Reliance Freight Co,Logistics & Freight,On-Contract,33,422.94,422.94,13957.02,13957.02,0,19-12-2025,23-12-2025,4,No,No
+PO-2025-0393,26-10-2025,GlobalRaw Corp,Raw Materials,On-Contract,87,175.35,175.35,15255.45,15255.45,0,05-11-2025,05-11-2025,0,Yes,No
+PO-2025-0394,09-03-2025,TechCore Systems,IT Hardware & Software,On-Contract,18,1326.55,1326.55,23877.9,23877.9,0,17-03-2025,17-03-2025,0,Yes,No
+PO-2025-0395,30-09-2025,SwiftMove Logistics,Logistics & Freight,Maverick,35,446.73,446.73,15635.55,15635.55,0,21-10-2025,19-10-2025,0,Yes,No
+PO-2025-0396,09-08-2025,Reliance Freight Co,Logistics & Freight,On-Contract,38,343.03,343.03,13035.14,13035.14,0,30-08-2025,28-08-2025,0,Yes,No
+PO-2025-0397,23-12-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,76,143.71,143.71,10921.96,10921.96,0,31-12-2025,30-12-2025,0,Yes,No
+PO-2025-0398,03-01-2025,Precision Parts Inc,Raw Materials,On-Contract,21,243.76,243.76,5118.96,5118.96,0,08-01-2025,06-01-2025,0,Yes,No
+PO-2025-0399,27-10-2025,TechCore Systems,IT Hardware & Software,On-Contract,15,1147.01,1147.01,17205.15,17205.15,0,09-11-2025,09-11-2025,0,Yes,No
+PO-2025-0400,13-10-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,40,367.69,367.69,14707.6,14707.6,0,02-11-2025,02-11-2025,0,Yes,No
+PO-2025-0401,04-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,61,153.09,153.09,9338.49,9338.49,0,12-12-2025,11-12-2025,0,Yes,No
+PO-2025-0402,27-01-2025,Reliance Freight Co,Logistics & Freight,On-Contract,5,511.97,511.97,2559.85,2559.85,0,06-02-2025,06-02-2025,0,Yes,Yes
+PO-2025-0403,09-07-2025,Precision Parts Inc,Raw Materials,On-Contract,118,427.13,427.13,50401.34,50401.34,0,16-07-2025,16-07-2025,0,Yes,No
+PO-2025-0404,31-03-2025,GlobalRaw Corp,Raw Materials,On-Contract,93,184.27,184.27,17137.11,17137.11,0,20-04-2025,18-04-2025,0,Yes,No
+PO-2025-0405,04-07-2025,Reliance Freight Co,Logistics & Freight,On-Contract,10,598.57,598.57,5985.7,5985.7,0,16-07-2025,14-07-2025,0,Yes,No
+PO-2025-0406,27-12-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,23,476.76,476.76,10965.48,10965.48,0,03-01-2026,12-01-2026,9,No,No
+PO-2025-0407,10-04-2025,Precision Parts Inc,Raw Materials,Maverick,21,206.17,206.17,4329.57,4329.57,0,29-04-2025,09-05-2025,10,No,No
+PO-2025-0408,20-09-2025,Horizon Packaging,MRO Supplies,On-Contract,116,114.11,114.11,13236.76,13236.76,0,03-10-2025,17-10-2025,14,No,No
+PO-2025-0409,23-08-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,76,43.02,43.02,3269.52,3269.52,0,11-09-2025,09-09-2025,0,Yes,No
+PO-2025-0410,11-06-2025,Precision Parts Inc,Raw Materials,On-Contract,22,351.27,351.27,7727.94,7727.94,0,29-06-2025,08-07-2025,9,No,No
+PO-2025-0411,11-10-2025,TechCore Systems,IT Hardware & Software,On-Contract,8,1641.47,1641.47,13131.76,13131.76,0,21-10-2025,20-10-2025,0,Yes,No
+PO-2025-0412,13-04-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,8,643.81,643.81,5150.48,5150.48,0,25-04-2025,24-04-2025,0,Yes,No
+PO-2025-0413,10-02-2025,GlobalRaw Corp,Raw Materials,On-Contract,30,399.84,399.84,11995.2,11995.2,0,02-03-2025,02-03-2025,0,Yes,No
+PO-2025-0414,21-05-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,22,329.05,329.05,7239.1,7239.1,0,10-06-2025,10-06-2025,0,Yes,No
+PO-2025-0415,17-01-2025,Horizon Packaging,MRO Supplies,On-Contract,114,52.09,52.09,5938.26,5938.26,0,07-02-2025,07-02-2025,0,Yes,No
+PO-2025-0416,18-04-2025,GlobalRaw Corp,Raw Materials,On-Contract,112,322.22,322.22,36088.64,36088.64,0,05-05-2025,04-05-2025,0,Yes,No
+PO-2025-0417,07-07-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,31,465.32,465.32,14424.92,14424.92,0,17-07-2025,15-07-2025,0,Yes,No
+PO-2025-0418,22-10-2025,GlobalRaw Corp,Raw Materials,On-Contract,89,385.35,385.35,34296.15,34296.15,0,03-11-2025,03-11-2025,0,Yes,No
+PO-2025-0419,31-08-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,32,179.31,179.31,5737.92,5737.92,0,05-09-2025,04-09-2025,0,Yes,No
+PO-2025-0420,15-10-2025,TechCore Systems,IT Hardware & Software,On-Contract,7,390.05,390.05,2730.35,2730.35,0,21-10-2025,21-10-2025,0,Yes,No
+PO-2025-0421,04-07-2025,TechCore Systems,IT Hardware & Software,On-Contract,13,329.75,329.75,4286.75,4286.75,0,20-07-2025,19-07-2025,0,Yes,No
+PO-2025-0422,29-11-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,27,296.29,296.29,7999.83,7999.83,0,09-12-2025,14-12-2025,5,No,No
+PO-2025-0423,26-08-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,26,339.82,339.82,8835.32,8835.32,0,04-09-2025,04-09-2025,0,Yes,No
+PO-2025-0424,10-06-2025,TechCore Systems,IT Hardware & Software,On-Contract,10,1208.08,1208.08,12080.8,12080.8,0,25-06-2025,25-06-2025,0,Yes,No
+PO-2025-0425,24-09-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,17,44.38,44.38,754.46,754.46,0,13-10-2025,11-10-2025,0,Yes,No
+PO-2025-0426,23-07-2025,Precision Parts Inc,Raw Materials,Maverick,33,128.7,128.7,4247.1,4247.1,0,31-07-2025,30-07-2025,0,Yes,No
+PO-2025-0427,02-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,92,266.24,266.24,24494.08,24494.08,0,19-12-2025,17-12-2025,0,Yes,No
+PO-2025-0428,16-06-2025,TechCore Systems,IT Hardware & Software,On-Contract,10,1122.82,1122.82,11228.2,11228.2,0,06-07-2025,06-07-2025,0,Yes,No
+PO-2025-0429,22-11-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,19,764.49,764.49,14525.31,14525.31,0,10-12-2025,10-12-2025,0,Yes,No
+PO-2025-0430,14-05-2025,TechCore Systems,IT Hardware & Software,On-Contract,18,1523.07,1523.07,27415.26,27415.26,0,23-05-2025,21-05-2025,0,Yes,Yes
+PO-2025-0431,02-09-2025,Horizon Packaging,MRO Supplies,On-Contract,117,70.4,68.37,8236.8,7999.29,-237.51,16-09-2025,15-09-2025,0,Yes,No
+PO-2025-0432,25-03-2025,TechCore Systems,IT Hardware & Software,On-Contract,10,418.81,418.81,4188.1,4188.1,0,11-04-2025,09-04-2025,0,Yes,No
+PO-2025-0433,20-05-2025,Reliance Freight Co,Logistics & Freight,On-Contract,22,335.81,335.81,7387.82,7387.82,0,03-06-2025,03-06-2025,0,Yes,No
+PO-2025-0434,20-05-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,14,172.33,172.33,2412.62,2412.62,0,09-06-2025,07-06-2025,0,Yes,No
+PO-2025-0435,05-01-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,78,58.66,58.66,4575.48,4575.48,0,17-01-2025,15-01-2025,0,Yes,No
+PO-2025-0436,17-01-2025,Reliance Freight Co,Logistics & Freight,Maverick,8,269.93,269.93,2159.44,2159.44,0,01-02-2025,30-01-2025,0,Yes,No
+PO-2025-0437,15-07-2025,Precision Parts Inc,Raw Materials,On-Contract,83,246.98,246.98,20499.34,20499.34,0,20-07-2025,20-07-2025,0,Yes,No
+PO-2025-0438,18-02-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,75,85.31,85.31,6398.25,6398.25,0,11-03-2025,09-03-2025,0,Yes,No
+PO-2025-0439,09-10-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,96,71.32,69.89,6846.72,6709.44,-137.28,30-10-2025,29-10-2025,0,Yes,No
+PO-2025-0440,08-01-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,5,893.71,893.71,4468.55,4468.55,0,18-01-2025,18-01-2025,0,Yes,No
+PO-2025-0441,21-03-2025,Reliance Freight Co,Logistics & Freight,On-Contract,15,374.96,374.96,5624.4,5624.4,0,06-04-2025,10-04-2025,4,No,No
+PO-2025-0442,02-07-2025,GlobalRaw Corp,Raw Materials,On-Contract,52,280.99,280.99,14611.48,14611.48,0,11-07-2025,09-07-2025,0,Yes,No
+PO-2025-0443,09-04-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,13,147.69,161.08,1919.97,2094.04,174.07,14-04-2025,13-04-2025,0,Yes,No
+PO-2025-0444,18-10-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,25,1002.59,1002.59,25064.75,25064.75,0,28-10-2025,27-10-2025,0,Yes,No
+PO-2025-0445,19-08-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,28,354.34,354.34,9921.52,9921.52,0,02-09-2025,02-09-2025,0,Yes,No
+PO-2025-0446,06-07-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,39,518.57,518.57,20224.23,20224.23,0,18-07-2025,16-07-2025,0,Yes,No
+PO-2025-0447,29-07-2025,Precision Parts Inc,Raw Materials,Maverick,37,134.45,134.45,4974.65,4974.65,0,13-08-2025,13-08-2025,0,Yes,No
+PO-2025-0448,17-01-2025,Precision Parts Inc,Raw Materials,Maverick,85,136.2,136.2,11577,11577,0,03-02-2025,03-02-2025,0,Yes,No
+PO-2025-0449,10-02-2025,Reliance Freight Co,Logistics & Freight,On-Contract,28,401.11,401.11,11231.08,11231.08,0,01-03-2025,02-03-2025,1,No,No
+PO-2025-0450,17-05-2025,PrimeMRO Solutions,MRO Supplies,Maverick,53,37.08,37.08,1965.24,1965.24,0,07-06-2025,05-06-2025,0,Yes,No
+PO-2025-0451,09-04-2025,TechCore Systems,IT Hardware & Software,On-Contract,22,1721.26,1721.26,37867.72,37867.72,0,30-04-2025,30-04-2025,0,Yes,No
+PO-2025-0452,12-12-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,11,225.06,225.06,2475.66,2475.66,0,31-12-2025,30-12-2025,0,Yes,No
+PO-2025-0453,15-08-2025,Nova Office Solutions,Facilities & Maintenance,On-Contract,25,308.11,308.11,7702.75,7702.75,0,31-08-2025,09-09-2025,9,No,No
+PO-2025-0454,07-10-2025,Precision Parts Inc,Raw Materials,Maverick,85,238.8,238.8,20298,20298,0,18-10-2025,18-10-2025,0,Yes,Yes
+PO-2025-0455,09-01-2025,Precision Parts Inc,Raw Materials,Maverick,21,219.11,219.11,4601.31,4601.31,0,30-01-2025,29-01-2025,0,Yes,No
+PO-2025-0456,22-05-2025,Reliance Freight Co,Logistics & Freight,On-Contract,14,192.43,192.43,2694.02,2694.02,0,12-06-2025,12-06-2025,0,Yes,No
+PO-2025-0457,12-05-2025,Precision Parts Inc,Raw Materials,On-Contract,75,362.31,362.31,27173.25,27173.25,0,26-05-2025,25-05-2025,0,Yes,No
+PO-2025-0458,23-10-2025,Reliance Freight Co,Logistics & Freight,On-Contract,7,478.86,460.51,3352.02,3223.57,-128.45,31-10-2025,30-10-2025,0,Yes,No
+PO-2025-0459,02-08-2025,PrimeMRO Solutions,MRO Supplies,On-Contract,110,126.18,124.08,13879.8,13648.8,-231,10-08-2025,14-08-2025,4,No,No
+PO-2025-0460,04-10-2025,GlobalRaw Corp,Raw Materials,On-Contract,76,170.56,170.56,12962.56,12962.56,0,13-10-2025,13-10-2025,0,Yes,No
+PO-2025-0461,16-02-2025,SwiftMove Logistics,Logistics & Freight,Maverick,14,209.49,209.49,2932.86,2932.86,0,28-02-2025,27-02-2025,0,Yes,No
+PO-2025-0462,14-09-2025,GlobalRaw Corp,Raw Materials,On-Contract,54,278.7,278.7,15049.8,15049.8,0,02-10-2025,30-09-2025,0,Yes,No
+PO-2025-0463,26-09-2025,Nova Office Solutions,Facilities & Maintenance,On-Contract,32,167.32,167.32,5354.24,5354.24,0,08-10-2025,07-10-2025,0,Yes,No
+PO-2025-0464,14-06-2025,TechCore Systems,IT Hardware & Software,On-Contract,11,553.88,553.88,6092.68,6092.68,0,30-06-2025,28-06-2025,0,Yes,No
+PO-2025-0465,30-04-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,25,1579.15,1619.35,39478.75,40483.75,1005,11-05-2025,09-05-2025,0,Yes,No
+PO-2025-0466,28-05-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,24,201.52,209.76,4836.48,5034.24,197.76,02-06-2025,31-05-2025,0,Yes,No
+PO-2025-0467,13-05-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,6,319.47,319.47,1916.82,1916.82,0,02-06-2025,31-05-2025,0,Yes,No
+PO-2025-0468,23-12-2025,Precision Parts Inc,Raw Materials,On-Contract,22,141.98,141.98,3123.56,3123.56,0,05-01-2026,05-01-2026,0,Yes,No
+PO-2025-0469,30-05-2025,GlobalRaw Corp,Raw Materials,On-Contract,150,442.28,442.28,66342,66342,0,16-06-2025,15-06-2025,0,Yes,No
+PO-2025-0470,14-09-2025,Precision Parts Inc,Raw Materials,On-Contract,25,133.12,133.12,3328,3328,0,03-10-2025,03-10-2025,0,Yes,No
+PO-2025-0471,17-12-2025,GlobalRaw Corp,Raw Materials,On-Contract,80,448.68,448.68,35894.4,35894.4,0,02-01-2026,01-01-2026,0,Yes,No
+PO-2025-0472,16-01-2025,TechCore Systems,IT Hardware & Software,On-Contract,14,1285.4,1285.4,17995.6,17995.6,0,29-01-2025,28-01-2025,0,Yes,No
+PO-2025-0473,27-04-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,32,586.74,586.74,18775.68,18775.68,0,15-05-2025,13-05-2025,0,Yes,No
+PO-2025-0474,05-10-2025,GlobalRaw Corp,Raw Materials,On-Contract,54,261.92,261.92,14143.68,14143.68,0,16-10-2025,15-10-2025,0,Yes,No
+PO-2025-0475,04-02-2025,GlobalRaw Corp,Raw Materials,On-Contract,27,372.59,372.59,10059.93,10059.93,0,12-02-2025,10-02-2025,0,Yes,No
+PO-2025-0476,23-11-2025,Horizon Packaging,MRO Supplies,On-Contract,28,45.39,50.77,1270.92,1421.56,150.64,06-12-2025,04-12-2025,0,Yes,No
+PO-2025-0477,02-11-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,27,185.76,185.76,5015.52,5015.52,0,14-11-2025,12-11-2025,0,Yes,No
+PO-2025-0478,05-04-2025,Reliance Freight Co,Logistics & Freight,Maverick,15,236.97,259.83,3554.55,3897.45,342.9,22-04-2025,20-04-2025,0,Yes,No
+PO-2025-0479,10-12-2025,TechCore Systems,IT Hardware & Software,On-Contract,7,1690.65,1690.65,11834.55,11834.55,0,21-12-2025,19-12-2025,0,Yes,No
+PO-2025-0480,07-05-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,21,1403,1403,29463,29463,0,25-05-2025,23-05-2025,0,Yes,No
+PO-2025-0481,26-09-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,34,522.15,584.59,17753.1,19876.06,2122.96,02-10-2025,01-10-2025,0,Yes,No
+PO-2025-0482,13-10-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,21,54.43,54.43,1143.03,1143.03,0,30-10-2025,30-10-2025,0,Yes,No
+PO-2025-0483,31-05-2025,GlobalRaw Corp,Raw Materials,On-Contract,138,393.86,393.86,54352.68,54352.68,0,06-06-2025,04-06-2025,0,Yes,No
+PO-2025-0484,23-12-2025,Horizon Packaging,MRO Supplies,On-Contract,72,28.86,28.86,2077.92,2077.92,0,01-01-2026,31-12-2025,0,Yes,No
+PO-2025-0485,15-06-2025,GlobalRaw Corp,Raw Materials,On-Contract,43,157.67,157.67,6779.81,6779.81,0,25-06-2025,23-06-2025,0,Yes,No
+PO-2025-0486,19-09-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,20,144.08,144.08,2881.6,2881.6,0,29-09-2025,28-09-2025,0,Yes,No
+PO-2025-0487,02-04-2025,Metro Facilities Ltd,Facilities & Maintenance,On-Contract,33,157.97,157.97,5213.01,5213.01,0,08-04-2025,07-04-2025,0,Yes,Yes
+PO-2025-0488,07-01-2025,Apex Industrial Supplies,MRO Supplies,On-Contract,84,150.16,150.16,12613.44,12613.44,0,26-01-2025,25-01-2025,0,Yes,No
+PO-2025-0489,15-08-2025,Vanguard IT Services,IT Hardware & Software,On-Contract,9,1623.25,1623.25,14609.25,14609.25,0,22-08-2025,20-08-2025,0,Yes,No
+PO-2025-0490,29-01-2025,Precision Parts Inc,Raw Materials,On-Contract,96,229.27,236.35,22009.92,22689.6,679.68,14-02-2025,12-02-2025,0,Yes,No
+PO-2025-0491,05-12-2025,Precision Parts Inc,Raw Materials,On-Contract,112,427.39,448.73,47867.68,50257.76,2390.08,15-12-2025,27-12-2025,12,No,No
+PO-2025-0492,07-08-2025,GlobalRaw Corp,Raw Materials,On-Contract,51,349.22,349.22,17810.22,17810.22,0,14-08-2025,12-08-2025,0,Yes,No
+PO-2025-0493,25-02-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,23,342.17,342.17,7869.91,7869.91,0,18-03-2025,26-03-2025,8,No,No
+PO-2025-0494,11-11-2025,Horizon Packaging,MRO Supplies,On-Contract,78,101.34,101.34,7904.52,7904.52,0,01-12-2025,01-12-2025,0,Yes,No
+PO-2025-0495,13-01-2025,GlobalRaw Corp,Raw Materials,On-Contract,73,383.86,383.86,28021.78,28021.78,0,01-02-2025,30-01-2025,0,Yes,No
+PO-2025-0496,06-01-2025,Reliance Freight Co,Logistics & Freight,Maverick,9,288.5,288.5,2596.5,2596.5,0,17-01-2025,16-01-2025,0,Yes,No
+PO-2025-0497,19-10-2025,TechCore Systems,IT Hardware & Software,On-Contract,12,1550.74,1550.74,18608.88,18608.88,0,24-10-2025,22-10-2025,0,Yes,No
+PO-2025-0498,21-03-2025,GlobalRaw Corp,Raw Materials,On-Contract,105,272.62,272.62,28625.1,28625.1,0,09-04-2025,09-04-2025,0,Yes,No
+PO-2025-0499,14-12-2025,SwiftMove Logistics,Logistics & Freight,On-Contract,18,409.83,409.83,7376.94,7376.94,0,29-12-2025,27-12-2025,0,Yes,No
+PO-2025-0500,16-01-2025,GlobalRaw Corp,Raw Materials,On-Contract,62,308.42,308.42,19122.04,19122.04,0,31-01-2025,11-02-2025,11,No,No
